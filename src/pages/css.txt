@@ -1,0 +1,369 @@
+/* account area start */
+
+.profile_sec {
+  padding: 100px 0px;
+}
+
+.profile_side_bar>ul {
+  margin-bottom: 0;
+}
+
+.profile_sec {
+  padding: 60px 0px;
+}
+
+.profile_side_bar>ul {
+  margin-bottom: 0;
+}
+
+.profile_side_bar>ul>li>a {
+  margin-bottom: 10px;
+  padding: 14px 30px;
+  font-size: 20px;
+  font-family: 'bahnchrift';
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.profile_side_bar>ul>li>a:hover {
+  color: #fff;
+  background: linear-gradient(89deg, rgb(253 183 64) 0%, rgb(243 108 66) 50%, rgb(215 56 40) 100%);
+}
+
+.profile_sec .profile_wrpr>h2 {
+  font-family: 'bahnchrift';
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+.profile_sec .profile_wrpr>form>.form-grp {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.profile_sec .profile_wrpr>form>.form-grp>* {
+  width: 50%;
+}
+
+.profile_sec .profile_wrpr>form>.form-grp label {
+  display: block;
+  font-size: 16px;
+  font-family: 'bahnchrift';
+  color: #fff;
+  margin-bottom: 5px;
+  position: relative;
+  width: fit-content;
+}
+
+.profile_sec .profile_wrpr>form>.form-grp input {
+  width: 100% !important;
+  height: 50px;
+  background: #0000;
+  border: 1px solid #d8d5d5;
+  border-radius: 7px;
+  color: #fff;
+  float: none;
+  font-weight: 400;
+  padding: 14px 20px;
+  transition: .6s;
+}
+
+.profile_sec .profile_wrpr>form>.form-grp label:after {
+  position: absolute;
+  content: "*";
+  color: red;
+  right: -11px;
+}
+
+.profile_side_bar {
+  height: 100%;
+  background: radial-gradient(circle, rgb(69 69 69) 0%, rgba(49, 49, 49, 1) 100%);
+  border-radius: 5px;
+}
+
+.profile_side_bar>ul>li:first-child>a {
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.profile_sec .profile_wrpr>form button {
+  border: 0;
+  color: #fff;
+  display: inline-block;
+  font-family: bahnchrift;
+  font-size: 18px;
+  line-height: 30px;
+  padding: 12px 50px;
+  text-align: center;
+  text-transform: uppercase;
+  width: 100%;
+  background: linear-gradient(89deg, rgb(253 183 64) 0%, rgb(243 108 66) 50%, rgb(215 56 40) 100%);
+  transition: 0.3s ease-in-out;
+  border-radius: 5px;
+}
+
+.orders_area_secc {
+  padding: 70px 0px;
+}
+
+.orders_area_secc table {
+  width: 100%;
+}
+
+.orders_area_secc table>thead>tr {
+  background: radial-gradient(circle, rgb(69 69 69) 0%, rgba(49, 49, 49, 1) 100%);
+}
+
+.orders_area_secc table>thead>tr>th {
+  padding: 10px;
+  text-align: center;
+}
+
+.orders_area_secc table>thead>tr {
+  background: linear-gradient(90deg, rgba(253, 183, 64, 1) 0%, rgba(243, 108, 66, 1) 50%, rgba(215, 56, 40, 1) 100%);
+}
+
+.orders_area_secc table>thead>tr>th {
+  padding: 10px;
+  text-align: center;
+}
+
+.orders_area_secc table tbody>tr>td {
+  padding: 10px;
+  text-align: center;
+  font-family: 'bahnchrift';
+  font-size: 15px;
+}
+
+.orders_area_secc table thead>tr>th {
+  font-family: 'bahnchrift';
+  font-weight: 300;
+  font-size: 17px;
+}
+
+.orders_area_secc table tbody>tr>td>a>svg {
+  font-size: 20px;
+}
+
+.profile_side_bar>ul>li.active>a {
+  background: linear-gradient(90deg, rgba(253, 183, 64, 1) 0%, rgba(243, 108, 66, 1) 50%, rgba(215, 56, 40, 1) 100%);
+}
+
+.orders_area_secc h2 {
+  font-family: 'bahnchrift';
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+.order_detail_secc {
+  padding: 70px 0px;
+}
+
+.order_detail_secc h2 {
+  font-family: 'bahnchrift';
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+.order_detail_secc .order_detail_wrpr>h3 {
+  font-size: 40px;
+  margin-bottom: 30px;
+  font-family: 'bahnchrift';
+  font-weight: 600;
+}
+
+.order_detail_secc .order_detail_wrpr>h3>span {
+  background: linear-gradient(90deg, rgba(253, 183, 64, 1) 0%, rgba(243, 108, 66, 1) 50%, rgba(215, 56, 40, 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.order_detail_secc .order_detail_wrpr>ul {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.order_detail_secc .order_detail_wrpr>ul>li {
+  font-family: 'bahnchrift';
+  font-size: 20px;
+}
+
+.order_detail_secc .order_detail_wrpr>ul>li>span {
+  padding: 5px 20px;
+  background: linear-gradient(90deg, rgba(253, 183, 64, 1) 0%, rgba(243, 108, 66, 1) 50%, rgba(215, 56, 40, 1) 100%);
+  border-radius: 30px;
+  color: #000;
+  text-transform: capitalize;
+  margin-left: 10px;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp {
+  padding: 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+  padding-bottom: 10px;
+  position: relative;
+  background: #231f20;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp>table {
+  width: 100%;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp>table>thead>tr>th {
+  padding: 0;
+  font-size: 20px;
+  text-transform: capitalize;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp>table>tbody>tr>td>img {
+  width: 110px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid #fff;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp>table>tbody>tr>td {
+  font-size: 16px;
+  font-family: 'bahnchrift';
+  padding: 10px;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp>table>thead>tr {
+  background: linear-gradient(90deg, rgba(253, 183, 64, 1) 0%, rgba(243, 108, 66, 1) 50%, rgba(215, 56, 40, 1) 100%);
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp>table>thead>tr>th {
+  padding: 10px;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp>table>thead>tr>th:first-child {
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border-collapse: inherit;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp>table>thead>tr>th:last-child {
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-collapse: inherit;
+}
+
+.order_detail_wrpr .custmer_details_wrp>.grp_box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  gap: 15px;
+}
+
+.order_detail_secc .order_detail_wrpr>.custmer_details_wrp {
+  margin-top: 30px;
+}
+
+.order_detail_wrpr .custmer_details_wrp>.grp_box>* {
+  width: 33.333333%;
+}
+
+.order_detail_wrpr .custmer_details_wrp>.grp_box:last-child>* {
+  width: 50%;
+}
+
+.order_detail_wrpr .custmer_details_wrp>.grp_box h4 {
+  font-size: 14px;
+  font-family: 'bahnchrift';
+  font-weight: 500;
+  text-transform: capitalize;
+  margin-bottom: 0px;
+  line-height: 23px;
+  color: #b1b1b1;
+}
+
+.order_detail_wrpr .custmer_details_wrp>.grp_box span {
+  font-size: 14px;
+  padding: 0px 10px;
+  display: block;
+  width: 100%;
+  color: #fff;
+  border-radius: 5px;
+  position: relative;
+  line-height: 28px;
+  font-family: 'bahnchrift';
+}
+
+.order_detail_wrpr .custmer_details_wrp>.grp_box span:after {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 0;
+  border-radius: 5px;
+  z-index: -1;
+  opacity: 1;
+  background: radial-gradient(circle, rgb(69 69 69) 0%, rgba(49, 49, 49, 1) 100%);
+}
+
+.order_detail_secc .order_detail_wrpr>.ordtop_wrp:after {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(253, 183, 64, 1) 0%, rgba(243, 108, 66, 1) 50%, rgba(215, 56, 40, 1) 100%);
+  left: 0;
+  top: 0;
+  border-radius: 5px;
+  z-index: -1;
+  transform: scaleX(1.005) scaleY(1.015);
+}
+
+.order_detail_secc .order_detail_wrpr>.ordbtm_wpr {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordbtm_wpr>h5 {
+  font-family: 'bahnchrift';
+  color: #f5f5f5;
+  margin-bottom: 10px;
+  font-size: 20px;
+  line-height: 1.2;
+  text-transform: capitalize;
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordbtm_wpr>h5:last-child {
+  margin: 0;
+}
+
+.order_detail_secc .order_detail_wrpr>.ordbtm_wpr>h5>span {
+  background: linear-gradient(90deg, rgba(253, 183, 64, 1) 0%, rgba(243, 108, 66, 1) 50%, rgba(215, 56, 40, 1) 100%);
+  color: #000;
+  padding: 5px 20px;
+  border-radius: 30px;
+  font-size: 30px;
+  line-height: 30px;
+}
+
+.profile_sec .profile_wrpr>form>.form-grp .password-field {
+  position: relative;
+}
+
+.profile_sec .profile_wrpr>form>.form-grp .password-field>span {
+  position: absolute;
+  right: 20px;
+  top: 12px;
+  cursor: pointer;
+}
+
+
+/* account area end */

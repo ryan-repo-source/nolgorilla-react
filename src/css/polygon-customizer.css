@@ -1,0 +1,61 @@
+/* Polygon Preview Modal Styles */
+.polygon-preview-modal {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.polygon-preview-modal canvas {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.2s ease;
+}
+
+.polygon-preview-modal canvas:active {
+  cursor: grabbing !important;
+}
+
+.polygon-preview-modal .controls {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.polygon-preview-modal .form-range {
+  height: 6px;
+}
+
+.polygon-preview-modal .form-range::-webkit-slider-thumb {
+  width: 18px;
+  height: 18px;
+  background: #c89d3d;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.polygon-preview-modal .form-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background: #c89d3d;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Upload area disabled state */
+.upload-placeholder label[disabled] {
+  pointer-events: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .polygon-preview-modal .modal-dialog {
+    margin: 10px;
+  }
+  
+  .polygon-preview-modal canvas {
+    max-height: 300px;
+  }
+}
